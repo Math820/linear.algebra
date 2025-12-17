@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>"概率论与数理统计"数学资源平台</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 封面界面 -->
+    <div id="coverScreen" class="cover-screen">
+        <img src="cover.png" alt="封面" class="cover-image">
+    </div>
+    
+    <!-- 主界面 -->
+    <div id="mainContent" class="main-content" style="display: none;">
+        <div class="header-image-container">
+            <img src="title.png" alt="标题" class="header-image">
+        </div>
+        
+        <div class="container">
+        <nav class="main-nav">
+            <div class="nav-container">
+                <span class="nav-item" data-module="module1">文化价值</span>
+                <span class="nav-item" data-module="module2">仿真技术</span>
+                <span class="nav-item" data-module="module3">课外拓展</span>
+                <span class="nav-item" data-module="module4">评价反馈</span>
+                <span class="nav-item" data-module="module5">视频库</span>
+            </div>
+        </nav>
+        
+        <main class="content-area" id="contentArea">
+            <!-- 内容区域将通过JavaScript动态加载 -->
+        </main>
+        </div>
+    </div>
+    
+    <!-- 所有模块内容（隐藏） -->
+    <div style="display: none;">
+        <!-- 文化价值模块 -->
+        <div id="module1-content">
+            <div class="module-layout">
+                <div class="left-panel">
+                    <h2>文化价值</h2>
+                    <ul class="subtitle-list">
+                        <li class="subtitle-item">
+                            <a href="#" class="subtitle-link" data-target="m1-content1">概念学习地图</a>
+                        </li>
+                        <li class="subtitle-item">
+                            <a href="#" class="subtitle-link" data-target="m1-content2">课程思政库</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="right-panel">
+                    <div id="m1-content1" class="content-section active">
+                        <h3>概念学习地图</h3>
+                        <div class="sub-content">
+                            <h4>基础概念</h4>
+                            <p>概率论与数理统计的基础概念体系，包括随机事件、概率、随机变量等核心概念的定义、性质和相互关系。</p>
+                            <ul>
+                                <li>随机事件与概率空间</li>
+                                <li>条件概率与独立性</li>
+                                <li>随机变量及其分布</li>
+                                <li>多维随机变量</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>核心理论</h4>
+                            <p>概率论与数理统计的核心理论框架，展示各理论之间的逻辑关系和应用场景。</p>
+                            <ul>
+                                <li>大数定律</li>
+                                <li>中心极限定理</li>
+                                <li>参数估计理论</li>
+                                <li>假设检验理论</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>应用拓展</h4>
+                            <p>概念在实际问题中的应用，建立理论与实践的桥梁。</p>
+                            <ul>
+                                <li>统计推断应用</li>
+                                <li>回归分析应用</li>
+                                <li>时间序列分析</li>
+                                <li>多元统计分析</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div id="m1-content2" class="content-section">
+                        <h3>课程思政库</h3>
+                        <div class="sub-content">
+                            <h4>科学精神</h4>
+                            <p>通过概率统计的学习，培养严谨的科学态度和求真务实的精神。</p>
+                            <ul>
+                                <li>数据驱动的科学思维</li>
+                                <li>实事求是的科学态度</li>
+                                <li>批判性思维培养</li>
+                                <li>创新精神激发</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>文化传承</h4>
+                            <p>了解概率统计的历史发展，传承数学文化，增强文化自信。</p>
+                            <ul>
+                                <li>概率统计发展史</li>
+                                <li>中外数学家的贡献</li>
+                                <li>数学文化的价值</li>
+                                <li>文化自信的培养</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>社会责任</h4>
+                            <p>运用统计方法服务社会，承担社会责任，体现家国情怀。</p>
+                            <ul>
+                                <li>统计在公共政策中的应用</li>
+                                <li>数据伦理与社会责任</li>
+                                <li>服务国家战略需求</li>
+                                <li>解决社会实际问题</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 仿真技术模块 -->
+        <div id="module2-content">
+            <div class="module-layout">
+                <div class="left-panel">
+                    <h2>仿真技术</h2>
+                    <ul class="subtitle-list">
+                        <li class="subtitle-item">
+                            <a href="#" class="subtitle-link" data-target="m2-content1">仿真代码库</a>
+                        </li>
+                        <li class="subtitle-item">
+                            <a href="#" class="subtitle-link" data-target="m2-content2">技术报告库</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="right-panel">
+                    <div id="m2-content1" class="content-section active">
+                        <h3>仿真代码库</h3>
+                        <div class="sub-content">
+                            <h4>蒙特卡洛模拟</h4>
+                            <p>提供各种蒙特卡洛模拟的代码实现，包括随机数生成、重要性采样等方法。</p>
+                            <ul>
+                                <li>随机数生成算法</li>
+                                <li>蒙特卡洛积分</li>
+                                <li>随机游走模拟</li>
+                                <li>马尔可夫链蒙特卡洛（MCMC）</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>统计分布模拟</h4>
+                            <p>各种概率分布的随机数生成和模拟代码。</p>
+                            <ul>
+                                <li>常见离散分布模拟</li>
+                                <li>常见连续分布模拟</li>
+                                <li>多维分布模拟</li>
+                                <li>自定义分布模拟</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>应用案例代码</h4>
+                            <p>实际应用场景的仿真代码示例。</p>
+                            <ul>
+                                <li>金融风险模拟</li>
+                                <li>排队系统仿真</li>
+                                <li>可靠性分析代码</li>
+                                <li>实验设计模拟</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div id="m2-content2" class="content-section">
+                        <h3>技术报告库</h3>
+                        <div class="sub-content">
+                            <h4>仿真方法研究</h4>
+                            <p>关于仿真技术方法的研究报告和技术文档。</p>
+                            <ul>
+                                <li>仿真算法优化</li>
+                                <li>收敛性分析</li>
+                                <li>误差估计方法</li>
+                                <li>计算效率提升</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>应用技术报告</h4>
+                            <p>仿真技术在各领域的应用研究报告。</p>
+                            <ul>
+                                <li>工程仿真应用报告</li>
+                                <li>金融仿真技术报告</li>
+                                <li>科学计算仿真报告</li>
+                                <li>系统仿真分析报告</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>技术实践总结</h4>
+                            <p>仿真技术实践中的经验总结和最佳实践。</p>
+                            <ul>
+                                <li>代码实现技巧</li>
+                                <li>性能优化经验</li>
+                                <li>常见问题解决</li>
+                                <li>工具使用指南</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 课外拓展模块 -->
+        <div id="module3-content">
+            <div class="module-layout">
+                <div class="left-panel">
+                    <h2>课外拓展</h2>
+                    <ul class="subtitle-list">
+                        <li class="subtitle-item">
+                            <a href="#" class="subtitle-link" data-target="m3-content1">应用案例库</a>
+                        </li>
+                        <li class="subtitle-item">
+                            <a href="#" class="subtitle-link" data-target="m3-content2">建模论文库</a>
+                        </li>
+                        <li class="subtitle-item">
+                            <a href="#" class="subtitle-link" data-target="m3-content3">学生作品库</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="right-panel">
+                    <div id="m3-content1" class="content-section active">
+                        <h3>应用案例库</h3>
+                        <div class="sub-content">
+                            <h4>金融领域案例</h4>
+                            <p>概率统计在金融领域的实际应用案例。</p>
+                            <ul>
+                                <li>期权定价案例</li>
+                                <li>风险评估案例</li>
+                                <li>投资组合优化</li>
+                                <li>信用评分模型</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>医学领域案例</h4>
+                            <p>统计方法在医学研究和临床实践中的应用。</p>
+                            <ul>
+                                <li>临床试验设计</li>
+                                <li>疾病诊断模型</li>
+                                <li>药物疗效评估</li>
+                                <li>流行病学调查</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>工程领域案例</h4>
+                            <p>统计方法在工程实践中的应用案例。</p>
+                            <ul>
+                                <li>质量控制案例</li>
+                                <li>可靠性分析案例</li>
+                                <li>实验设计应用</li>
+                                <li>系统优化案例</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div id="m3-content2" class="content-section">
+                        <h3>建模论文库</h3>
+                        <div class="sub-content">
+                            <h4>统计建模论文</h4>
+                            <p>优秀的统计建模研究论文，涵盖各种建模方法。</p>
+                            <ul>
+                                <li>回归分析建模</li>
+                                <li>时间序列建模</li>
+                                <li>多元统计分析</li>
+                                <li>贝叶斯统计建模</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>应用建模论文</h4>
+                            <p>实际问题的统计建模研究论文。</p>
+                            <ul>
+                                <li>经济预测模型</li>
+                                <li>环境统计模型</li>
+                                <li>社会调查建模</li>
+                                <li>生物统计模型</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>方法创新论文</h4>
+                            <p>统计方法创新和理论发展的研究论文。</p>
+                            <ul>
+                                <li>新统计方法提出</li>
+                                <li>方法改进研究</li>
+                                <li>理论拓展论文</li>
+                                <li>交叉学科研究</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div id="m3-content3" class="content-section">
+                        <h3>学生作品库</h3>
+                        <div class="sub-content">
+                            <h4>课程设计作品</h4>
+                            <p>学生完成的课程设计作品展示。</p>
+                            <ul>
+                                <li>统计调查设计</li>
+                                <li>数据分析项目</li>
+                                <li>建模实践作品</li>
+                                <li>软件应用作品</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>竞赛获奖作品</h4>
+                            <p>学生在各类统计建模竞赛中的获奖作品。</p>
+                            <ul>
+                                <li>数学建模竞赛作品</li>
+                                <li>数据科学竞赛作品</li>
+                                <li>统计应用竞赛作品</li>
+                                <li>创新设计作品</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>优秀作业展示</h4>
+                            <p>学生优秀作业和学习成果展示。</p>
+                            <ul>
+                                <li>理论分析作业</li>
+                                <li>计算实践作业</li>
+                                <li>案例分析作业</li>
+                                <li>综合应用作业</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 评价反馈模块 -->
+        <div id="module4-content">
+            <div class="module-layout">
+                <div class="left-panel">
+                    <h2>评价反馈</h2>
+                    <ul class="subtitle-list">
+                        <li class="subtitle-item">
+                            <a href="#" class="subtitle-link" data-target="m4-content1">试题库</a>
+                        </li>
+                        <li class="subtitle-item">
+                            <a href="#" class="subtitle-link" data-target="m4-content2">问卷库</a>
+                        </li>
+                        <li class="subtitle-item">
+                            <a href="#" class="subtitle-link" data-target="m4-content3">算理心声</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="right-panel">
+                    <div id="m4-content1" class="content-section active">
+                        <h3>试题库</h3>
+                        <div class="sub-content">
+                            <h4>章节测试题</h4>
+                            <p>按章节组织的测试题目，涵盖各个知识点。</p>
+                            <ul>
+                                <li>随机事件与概率测试题</li>
+                                <li>随机变量分布测试题</li>
+                                <li>数字特征测试题</li>
+                                <li>参数估计测试题</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>综合测试题</h4>
+                            <p>综合性的测试题目，考察综合应用能力。</p>
+                            <ul>
+                                <li>概率论综合测试</li>
+                                <li>数理统计综合测试</li>
+                                <li>全课程综合测试</li>
+                                <li>应用能力测试</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>历年考试题</h4>
+                            <p>历年考试真题和模拟试题。</p>
+                            <ul>
+                                <li>期中考试真题</li>
+                                <li>期末考试真题</li>
+                                <li>模拟考试题</li>
+                                <li>考研真题精选</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div id="m4-content2" class="content-section">
+                        <h3>问卷库</h3>
+                        <div class="sub-content">
+                            <h4>学习情况调查</h4>
+                            <p>了解学生学习情况的调查问卷。</p>
+                            <ul>
+                                <li>学习兴趣调查</li>
+                                <li>学习困难调查</li>
+                                <li>学习方法调查</li>
+                                <li>学习效果调查</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>教学反馈问卷</h4>
+                            <p>收集学生对教学的意见和建议。</p>
+                            <ul>
+                                <li>教学内容反馈</li>
+                                <li>教学方法反馈</li>
+                                <li>教学资源反馈</li>
+                                <li>整体满意度调查</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>应用能力评估</h4>
+                            <p>评估学生统计应用能力的问卷。</p>
+                            <ul>
+                                <li>统计思维评估</li>
+                                <li>数据分析能力评估</li>
+                                <li>问题解决能力评估</li>
+                                <li>创新能力评估</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div id="m4-content3" class="content-section">
+                        <h3>算理心声</h3>
+                        <div class="sub-content">
+                            <h4>学习感悟</h4>
+                            <p>学生分享学习概率统计的感悟和体会。</p>
+                            <ul>
+                                <li>学习心得分享</li>
+                                <li>学习方法交流</li>
+                                <li>学习困难克服</li>
+                                <li>学习收获总结</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>应用体验</h4>
+                            <p>学生分享统计方法在实际应用中的体验。</p>
+                            <ul>
+                                <li>实践项目体验</li>
+                                <li>案例分析体会</li>
+                                <li>软件使用心得</li>
+                                <li>应用创新想法</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>建议意见</h4>
+                            <p>学生对课程和平台建设的建议和意见。</p>
+                            <ul>
+                                <li>课程改进建议</li>
+                                <li>资源建设建议</li>
+                                <li>平台功能建议</li>
+                                <li>学习支持建议</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 视频库模块 -->
+        <div id="module5-content">
+            <div class="module-layout">
+                <div class="left-panel">
+                    <h2>视频库</h2>
+                    <ul class="subtitle-list">
+                        <li class="subtitle-item">
+                            <a href="#" class="subtitle-link" data-target="m5-content1">微课</a>
+                        </li>
+                        <li class="subtitle-item">
+                            <a href="#" class="subtitle-link" data-target="m5-content2">精品课</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="right-panel">
+                    <div id="m5-content1" class="content-section active">
+                        <h3>微课</h3>
+                        <div class="sub-content">
+                            <h4>知识点微课</h4>
+                            <p>针对具体知识点的短小精悍的微课视频。</p>
+                            <ul>
+                                <li>概率定义与性质</li>
+                                <li>条件概率与独立性</li>
+                                <li>随机变量及其分布</li>
+                                <li>数字特征计算</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>例题讲解微课</h4>
+                            <p>典型例题的详细讲解视频。</p>
+                            <ul>
+                                <li>概率计算例题</li>
+                                <li>分布函数例题</li>
+                                <li>参数估计例题</li>
+                                <li>假设检验例题</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>方法技巧微课</h4>
+                            <p>解题方法和技巧的讲解视频。</p>
+                            <ul>
+                                <li>概率计算技巧</li>
+                                <li>统计推断方法</li>
+                                <li>软件操作技巧</li>
+                                <li>常见错误分析</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div id="m5-content2" class="content-section">
+                        <h3>精品课</h3>
+                        <div class="sub-content">
+                            <h4>系统课程</h4>
+                            <p>完整的概率论与数理统计系统课程视频。</p>
+                            <ul>
+                                <li>概率论完整课程</li>
+                                <li>数理统计完整课程</li>
+                                <li>应用统计课程</li>
+                                <li>高级统计课程</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>专题讲座</h4>
+                            <p>深入探讨特定主题的专题讲座视频。</p>
+                            <ul>
+                                <li>统计推断专题</li>
+                                <li>回归分析专题</li>
+                                <li>时间序列专题</li>
+                                <li>多元统计专题</li>
+                            </ul>
+                        </div>
+                        <div class="sub-content">
+                            <h4>名师课程</h4>
+                            <p>知名教授和专家的精品课程视频。</p>
+                            <ul>
+                                <li>专家讲座系列</li>
+                                <li>名师授课视频</li>
+                                <li>学术前沿报告</li>
+                                <li>应用案例讲座</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

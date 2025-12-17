@@ -1,0 +1,311 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Microsoft YaHei', 'SimHei', Arial, sans-serif;
+    background-image: url('background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    padding: 0;
+    margin: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* 封面界面样式 */
+.cover-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+    cursor: pointer;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+}
+
+.cover-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* 主界面样式 */
+.main-content {
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* 标题图片容器 - 随页面滚动 */
+.header-image-container {
+    position: relative;
+    width: 100%;
+    z-index: 5;
+    margin: 0;
+    padding: 0;
+}
+
+.header-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    position: relative;
+    z-index: 10;
+}
+
+
+.main-title {
+    color: #ffffff;
+    font-size: 2.5em;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    letter-spacing: 2px;
+}
+
+/* 主导航样式 - 纯文字，无框 */
+.main-nav {
+    margin: 0;
+    padding: 20px 0;
+    position: relative;
+    z-index: 10;
+    background: transparent;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: nowrap;
+    width: 100%;
+    padding: 0 20px;
+}
+
+.nav-item {
+    font-size: 2.5em;
+    font-weight: 700;
+    color: #1a4d8c; /* 蓝色文字，与背景图片协调 */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Microsoft YaHei', 'SimHei', Arial, sans-serif;
+    text-shadow: 2px 2px 6px rgba(255, 255, 255, 0.95);
+    letter-spacing: 3px;
+    /* 无背景、无边框、无阴影 */
+    background: none;
+    border: none;
+    padding: 0;
+    box-shadow: none;
+    position: relative;
+    z-index: 10;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.nav-item:hover {
+    color: #0d3a6b;
+    text-shadow: 2px 2px 4px rgba(255, 255, 255, 1);
+    transform: scale(1.1);
+}
+
+.nav-item.active {
+    color: #0d3a6b;
+    text-shadow: 2px 2px 4px rgba(255, 255, 255, 1);
+    border-bottom: 3px solid #1a4d8c;
+    padding-bottom: 5px;
+}
+
+/* 内容区域 */
+.content-area {
+    margin-top: 30px;
+    min-height: 500px;
+    position: relative;
+    z-index: 10;
+}
+
+/* 模块布局样式 */
+
+.module-layout {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.left-panel {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    height: fit-content;
+}
+
+.left-panel h2 {
+    color: #333;
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #667eea;
+}
+
+.subtitle-list {
+    list-style: none;
+}
+
+.subtitle-item {
+    margin-bottom: 12px;
+}
+
+.subtitle-link {
+    display: block;
+    padding: 15px 20px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    color: #333;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 1.1em;
+    border-left: 4px solid transparent;
+}
+
+.subtitle-link:hover {
+    background: #e8e8e8;
+    border-left-color: #667eea;
+    transform: translateX(5px);
+}
+
+.subtitle-link.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #ffffff;
+    border-left-color: #764ba2;
+    font-weight: 600;
+}
+
+.right-panel {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    padding: 35px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    min-height: 500px;
+}
+
+.content-section {
+    display: none;
+}
+
+.content-section.active {
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.content-section h3 {
+    color: #333;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #667eea;
+}
+
+.content-section p {
+    color: #555;
+    line-height: 1.8;
+    font-size: 1.1em;
+    margin-bottom: 15px;
+}
+
+.content-section ul {
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+
+.content-section li {
+    color: #555;
+    line-height: 1.8;
+    font-size: 1.1em;
+    margin-bottom: 10px;
+}
+
+.sub-content {
+    margin-bottom: 30px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.sub-content:last-child {
+    border-bottom: none;
+}
+
+.sub-content h4 {
+    color: #667eea;
+    font-size: 1.3em;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.sub-content p {
+    margin-bottom: 12px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .module-layout {
+        grid-template-columns: 1fr;
+    }
+    
+    .nav-container {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+    
+    .nav-item {
+        font-size: 1.8em;
+        letter-spacing: 2px;
+    }
+    
+    .header-image {
+        width: 100%;
+    }
+    
+    .cover-image {
+        object-fit: cover;
+    }
+}
+
